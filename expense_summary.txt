@@ -1,0 +1,34 @@
+MONTHLY EXPENSE REPORT
+======================
+
+Valid records: 45
+Skipped records: 2
+
+MONTHLY TOTALS
+2026-10: 9000.00
+2026-11: 10700.00
+2026-12: 11770.00
+
+CATEGORY TOTALS
+Shopping: 13150.00
+Bills: 7550.00
+Food: 4800.00
+Entertainment: 4450.00
+Transport: 1520.00
+
+TOP 3 EXPENSES EACH MONTH
+
+2026-10
+2026-10-13 | Shopping | 1500.00 | Bag
+2026-10-03 | Shopping | 1200.00 | Clothes
+2026-10-14 | Bills | 1000.00 | Water bill
+
+2026-11
+2026-11-03 | Shopping | 1800.00 | Clothes
+2026-11-13 | Shopping | 1600.00 | Bag
+2026-11-08 | Shopping | 1100.00 | Shoes
+
+2026-12
+2026-12-03 | Shopping | 2000.00 | Clothes
+2026-12-13 | Shopping | 1750.00 | Bag
+2026-12-08 | Shopping | 1300.00 | Shoes

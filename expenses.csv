@@ -1,0 +1,48 @@
+date,category,amount,note
+2026-10-01,Food,250,Groceries
+2026-10-02,Transport,100,Bus fare
+2026-10-03,Shopping,1200,Clothes
+2026-10-04,Bills,800,Electricity
+2026-10-05,Entertainment,500,Movie
+2026-10-06,Food,350,Restaurant
+2026-10-07,Transport,150,Auto fare
+2026-10-08,Shopping,900,Shoes
+2026-10-09,Bills,600,Internet
+2026-10-10,Food,450,Groceries
+2026-10-11,Entertainment,700,Concert
+2026-10-12,Transport,200,Taxi
+2026-10-13,Shopping,1500,Bag
+2026-10-14,Bills,1000,Water bill
+2026-10-15,Food,300,Vegetables
+2026-11-01,Food,400,Groceries
+2026-11-02,Transport,120,Bus fare
+2026-11-03,Shopping,1800,Clothes
+2026-11-04,Bills,850,Electricity
+2026-11-05,Entertainment,600,Movie
+2026-11-06,Food,500,Restaurant
+2026-11-07,Transport,180,Auto fare
+2026-11-08,Shopping,1100,Shoes
+2026-11-09,Bills,650,Internet
+2026-11-10,Food,350,Groceries
+2026-11-11,Entertainment,900,Concert
+2026-11-12,Transport,250,Taxi
+2026-11-13,Shopping,1600,Bag
+2026-11-14,Bills,950,Water bill
+2026-11-15,Food,450,Vegetables
+2026-12-01,Food,300,Groceries
+2026-12-02,Transport,130,Bus fare
+2026-12-03,Shopping,2000,Clothes
+2026-12-04,Bills,900,Electricity
+2026-12-05,Entertainment,750,Movie
+2026-12-06,Food,550,Restaurant
+2026-12-07,Transport,170,Auto fare
+2026-12-08,Shopping,1300,Shoes
+2026-12-09,Bills,700,Internet
+2026-12-10,Food,400,Groceries
+2026-12-11,Entertainment,1000,Concert
+2026-12-12,Transport,220,Taxi
+2026-12-13,Shopping,1750,Bag
+2026-12-14,Bills,1100,Water bill
+2026-12-15,Food,500,Vegetables
+2026-12-16,Food,,Missing amount example
+2026-12-17,Shopping,-500,Negative amount example
